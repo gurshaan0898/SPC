@@ -1,5 +1,4 @@
 /*
-Calculate amount using compound interest bookmark_border
 Write a program to calculate the amount using compound interest .
 Input Format
 
