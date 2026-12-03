@@ -7,7 +7,7 @@ Sample Input :1234
 Sample Output :5*/
 
 #include <stdio.h>
-/* Include other headers as needed */
+
 int main()
 {
     int n;
@@ -18,6 +18,6 @@ int main()
     int fourth = n%10;
     int sum = first + fourth;
     printf("%d",sum);
-    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
+
     return 0;
 }
