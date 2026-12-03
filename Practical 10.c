@@ -1,33 +1,30 @@
+/*
+Calculate amount using compound interest bookmark_border
+Write a program to calculate the amount using compound interest .
+Input Format
 
-// Write a program to find the smallest of the two numbers.
+ Each test case contains three floating numbers denoting principle amount, rate and time.
 
-// Input
+ Output Format
 
-// Each test case contains 2 numbers a and b, separated by a space where a not equal to b. 
-// Output
+ Print the amount upto 1(one) decimal point as shown below.
 
-// Print the smallest number.
-// Sample Input 1
+ Sample Input
 
-// 10 20
-// Sample Output 1
+ 1000 5 2
 
-// 10
-// Sample Input 2
+ Sample output
 
-// 80 70
-// Sample Output 2
+ 1102.5
 
-// 70 
-
-
+ */
 #include <stdio.h>
-/* Include other headers as needed */
-int main()
-{  int a,b;
- scanf("%d %d",&a,&b);
- int smallest = (a<b) ? a : b ;
- printf("%d \n",smallest);
-    /* Enter your code here. Read input from STDIN. Print output to STDOUT */
-    return 0;
+#include <math.h>
+int main() {
+double principle, rate, time;
+while (scanf("%lf %lf %lf", &principle, &rate, &time) == 3) {
+double amount = principle * pow(1.0 + (rate / 100.0), time);
+printf("%.1f\n", amount);
+}
+return 0;
 }
