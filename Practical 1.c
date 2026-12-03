@@ -1,6 +1,6 @@
 //Modify the program to print a greeting message (e.g., "Have a good day." ).
 
-#include <stdio.h>
+#include <stdio.h> 
 int main()
 {
  printf("Have a good day.");
