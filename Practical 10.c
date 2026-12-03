@@ -1,4 +1,4 @@
-//
+
 // Write a program to find the smallest of the two numbers.
 
 // Input
