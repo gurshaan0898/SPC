@@ -7,7 +7,7 @@ Output Format:
 Print the 3 integers separated by space.
 
 Sample Input
-10 20 30
+10 20 30 
 
 Sample Output
 10 20 30*/
